@@ -3,7 +3,7 @@
 * 関連性のあるデータを表形式( Excelのように)で紐づけて管理するデータマネジメントシステム
 * RDBは一件のデータを複数の属性の値の組として表現し、組を列挙することでデータを格納していく方式
 
-例）MySQL、PostgreSQL、SQLite、Cassandra、MongoDB、Redis
+例）MySQL、PostgreSQL、SQLite等
 
 
 ### MySQL
