@@ -34,3 +34,12 @@
 |  データ保全性  |  ○ | △　<br> トランザクション保証付きも有り  |
 |  性能	  |  △  | ○　<br> 大量データ処理、分散処理が可能|
 
+
+
+
+### Redis【 Remote dictionary server 】
+* Redis は、Key-Value型 の NoSQL データベース
+
+
+参考サイト
+https://qiita.com/wind-up-bird/items/f2d41d08e86789322c71
