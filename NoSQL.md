@@ -43,5 +43,8 @@
 * 保存する値（value）として様々なデータ構造を利用することができ、文字列、バイナリデータ、リスト、集合（セット）、ハッシュなどを保存することができる。
 
 参考サイト
-Redis
+NoSQL:
+https://qiita.com/t_nakayama0714/items/0ff7644666f0122cfba1#nosql-vs-yesql
+
+Redis:
 https://qiita.com/wind-up-bird/items/f2d41d08e86789322c71
