@@ -6,10 +6,15 @@
 例）MySQL、PostgreSQL、SQLite等
 
 
-### MySQL
+### MySQLとは
 * オープンソース(GPL)で基本的に無料
 * Linux、Windows、Mac OS Xなど複数のOSで利用可
 * 巨大サイトの利用に耐える頑丈さ
-* 操作方法はシンプル(CMSでは初期設定すれば、通常利用では操作がほぼ不要)
-* 巨大企業オラクルが開発(サン・マイクロシステムズより買収)
+* 操作方法はシンプル
+* オラクルが開発(サン・マイクロシステムズより買収)
 * 便利な管理ツールが充実(phpMyAdmin、MySQL Workbenchなど)
+
+### PostgreSQLとは
+* オープンソース(GPL)で基本的に無料
+* Linux、Windows、Mac OS Xなど複数のOSで利用可
+![PostgreSQL](https://ja.wikipedia.org/wiki/PostgreSQL#/media/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Postgresql_elephant.svg)
