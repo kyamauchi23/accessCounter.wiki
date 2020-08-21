@@ -52,15 +52,16 @@ NoSQL
 
 ### 実際にRedisを用いて実装して気づいた点
 * キー（Key）とバリュー(Value)の組み合わせだけで実装できたので、新たに保持したいデータが増えても拡張性がMySQLよりも高いと感じた
+
+  ※保持可能なデータ型(String,Hash,List,Set,SortedSet)
 * 最初は設定周りで不明点が多かった
 * 分散性の高さ、処理速度の速さについては大規模な開発でないと実感は湧かなそう、、
 
 
-参考サイト
-NoSQL:
+# 参考サイト
+### NoSQL
 https://qiita.com/t_nakayama0714/items/0ff7644666f0122cfba1#nosql-vs-yesql
 
-Redis:
+### Redis
 https://qiita.com/wind-up-bird/items/f2d41d08e86789322c71
-
 https://marunouchi-tech.i-studio.co.jp/3366/
