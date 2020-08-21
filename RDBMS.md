@@ -17,4 +17,28 @@
 ### PostgreSQLとは
 * オープンソース(GPL)で基本的に無料
 * Linux、Windows、Mac OS Xなど複数のOSで利用可
-![PostgreSQL](https://ja.wikipedia.org/wiki/PostgreSQL#/media/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Postgresql_elephant.svg)
+* PostgreSQL Global Development Groupによって開発
+* 多機能である
+
+### MySQLとPostgreSQLの違い
+|    |  MySQL  |  PostgreSQl  |
+| ---- | ---- | ---- |
+|  一言で |  シンプルなWebサービスに向いている  | 	多機能　 |
+|  コスト |  △  | ○　 |
+|  ストレージアーキテクチャ |  更新型 | 追記型　  |
+|  便利機能 |  | PostGIS というサードパーティの OSS ツール<br>　(PostgreSQL が選ばれる理由)  |
+
+
+* コスト：ポスグレはオープンソースなので、無料。MySQLは無料〜¥600,000/年
+* ストレージアーキテクチャ:
+
+ 　　更新型・・・対象レコードをそのまま更新
+
+ 　　追記型・・・既存レコードを保持したまま、空き領域を使用して更新データを追記する
+
+- PostGIS
+   - PostgreSQL データベースで地理空間情報を扱うための拡張である
+   - 地理データ型として、点、線分、ポリゴン とそれらの複数の組み合わせを扱うことができる。
+   - 地理空間情報とそれ以外の情報を組み合わせて検索することができる
+
+https://employment.en-japan.com/engineerhub/entry/2017/09/05/110000
