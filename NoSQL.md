@@ -44,6 +44,7 @@ NoSQL
 
 
 
+
 ### Redis【 Remote dictionary server 】
 * Redis は、Key-Value型 の NoSQL データベース
 * 任意の保存したいデータ（値：value）に対し、対応する一意の標識（キー：key）を設定し、これらをペアで保存する
