@@ -46,3 +46,4 @@
   - ストアドプロシージャ・トリガ・ビュー・ユーザー定義関数・トランザクション……。
 
 https://employment.en-japan.com/engineerhub/entry/2017/09/05/110000
+https://agency-star.co.jp/column/postgresql
