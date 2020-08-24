@@ -45,10 +45,10 @@
 - 多機能
   - ストアドプロシージャ・トリガ・ビュー・ユーザー定義関数・トランザクション……。
 
-### 扱えるデータ型やコマンドの違いについてのリンク
+### 扱えるデータ型やコマンド、書き方等についてのリンク
 - [MySQLとPostgresのデータ型対応表](https://qiita.com/suin/items/85b1e3eebb99777b171d)
 - [MySQLとPostgreSQLコマンド比較表](https://qiita.com/aosho235/items/c657e2fcd15fa0647471)
-- [ギャップ](https://qiita.com/laqiiz/items/05975f662fc9697cfd21)
+- [PostgreSQLに入門して感じた18のギャップ](https://qiita.com/laqiiz/items/05975f662fc9697cfd21)
 
 
 ### postgreSQLの拡張性についてのリンク
