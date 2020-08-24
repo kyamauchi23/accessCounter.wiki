@@ -45,5 +45,11 @@
 - 多機能
   - ストアドプロシージャ・トリガ・ビュー・ユーザー定義関数・トランザクション……。
 
+### 扱えるデータ型に違いがあった
+* https://qiita.com/suin/items/85b1e3eebb99777b171d
+- postgreSQLの場合だと、
+
+
+
 https://employment.en-japan.com/engineerhub/entry/2017/09/05/110000
 https://agency-star.co.jp/column/postgresql
