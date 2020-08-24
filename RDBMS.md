@@ -46,8 +46,10 @@
   - ストアドプロシージャ・トリガ・ビュー・ユーザー定義関数・トランザクション……。
 
 ### 扱えるデータ型やコマンドの違いについてのリンク
-* https://qiita.com/suin/items/85b1e3eebb99777b171d
-- https://qiita.com/aosho235/items/c657e2fcd15fa0647471
+- [MySQLとPostgresのデータ型対応表](https://qiita.com/suin/items/85b1e3eebb99777b171d)
+- [MySQLとPostgreSQLコマンド比較表](https://qiita.com/aosho235/items/c657e2fcd15fa0647471)
+- [ギャップ](https://qiita.com/laqiiz/items/05975f662fc9697cfd21)
+
 
 ### postgreSQLの拡張性についてのリンク
 - https://www.ntt-tx.co.jp/column/postgresql_blog/20180320/
