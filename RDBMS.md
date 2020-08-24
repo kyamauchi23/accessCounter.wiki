@@ -21,7 +21,7 @@
 * 多機能である
 
 ### MySQLとPostgreSQLの違い
-|    |  MySQL  |  PostgreSQl  |
+|    |  MySQL  |  PostgreSQL  |
 | ---- | ---- | ---- |
 |  一言で |  シンプルなWebサービスに向いている  | 	多機能　 |
 |  コスト |  △  | ○　 |
