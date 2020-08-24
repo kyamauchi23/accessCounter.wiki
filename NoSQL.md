@@ -80,3 +80,4 @@ https://qiita.com/t_nakayama0714/items/0ff7644666f0122cfba1#nosql-vs-yesql
 ### Redis
 https://qiita.com/wind-up-bird/items/f2d41d08e86789322c71
 https://marunouchi-tech.i-studio.co.jp/3366/
+https://www.codeflow.site/ja/article/spring-data-redis-tutorial
