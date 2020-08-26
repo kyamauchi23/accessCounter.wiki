@@ -75,13 +75,22 @@
 ## @CacheRemoveAll
 - @CacheRemoveAllを指定するとキャッシュ全体を削除できます。
 
-# Spring cacheの有無での時間比較
-- No Cache:0.007sくらい
-- Cache:0.003sくらい
+## Spring cacheの有無による時間を計測
+重たい処理を挟んでより分かりやすく
 
-初回アクセス時には、キャッシュとDBの両方にアクセスする必要があるので初回のみ時間が掛かると思われる。
-- No Cache:0.130s
-- Cache:0.210s
+`    private void heavyTask() {`
+        `try {`
+            `Thread.sleep(2_000L);`
+        `} catch (InterruptedException e) {`
+            `e.printStackTrace();`
+        `}`
+    `}`
+- No Cache:2.01sくらい
+- Cache:0.005sくらい
+
+cacheを用いた初回アクセス時には、キャッシュとDBの両方にアクセスする必要があるので初回のみ時間が掛かると思われる。
+初回アクセス時：2.188758885s
+2回目：0.004691093s
 
 
 ### 参考サイト
