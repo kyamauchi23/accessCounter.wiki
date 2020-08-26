@@ -54,6 +54,9 @@
 ## @CacheRemoveAll
 - @CacheRemoveAllを指定するとキャッシュ全体を削除できます。
 
+# Spring cacheの有無での時間比較
+- No Cache:0.007sくらい
+- Cache:0.003sくらい
 
 
 ### 参考サイト
