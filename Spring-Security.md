@@ -56,4 +56,7 @@ public class WebBasicAuthSecurityConfiguration extends WebSecurityConfigurerAdap
 }
 ```
 
+(2)pringSecurityの制限を無視してほしい場所の指定をします
+- 例： 静的ファイルなどを置いている場所、ロゴとか
+
 [参考サイト](https://codezine.jp/article/detail/11703)
